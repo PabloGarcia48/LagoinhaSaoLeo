@@ -40,7 +40,7 @@ Preferred current section order:
 The old "Agenda" section was changed into "Encontros em nossa Igreja".
 This section should describe the gatherings that happen at the church building:
 
-- "Culto de celebração": Sunday, 19h
+- "Culto de celebração": Sunday, 19h30
 - "GC Legacy": Henrique e Janaína
 
 Correct church address:
